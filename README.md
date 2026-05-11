@@ -5,7 +5,7 @@ pursuing an IT Business Analyst / Product Analyst career path.
 
 - Currently: BA Intern @ AI Power | Studying IT BA Level 2 @ MindX  
 - Focus: Requirement Analysis, BRD/FSD, BPMN, Loyalty & Clinical Systems  
-- Tools: Figma, Draw.io, Jira, Postman, Claude/ChatGPT  
+- Tools: Figma, Draw.io, Jira, Claude/ChatGPT  
 - English: IELTS 7.0  
 
 **Contact:** dohuynhminhkhanh@gmail.com  
