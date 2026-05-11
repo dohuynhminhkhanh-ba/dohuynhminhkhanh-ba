@@ -15,8 +15,8 @@ pursuing an IT Business Analyst / Product Analyst career path.
 
 ## 📁 Featured Projects
 
-   **Wander Go** — Travel planning app with full BA documentation  
-   **Loyalty Platform Case Study** — Sanitized artifacts from internship  
-   **BA Learning Notes** — BPMN patterns, API basics, BA frameworks  
+   **Wander Go** - Travel planning app with full BA documentation  
+   **Loyalty Platform Case Study** - Sanitized artifacts from internship  
+   **BA Learning Notes** - BPMN patterns, BA frameworks  
 
 (Pinned repositories below ⬇️)
